@@ -176,7 +176,7 @@
 
     let completedTasks = 0;
     const totalTasks = 6;
-    const ADSGRAM_BLOCK_ID = "65665";
+    const ADSGRAM_BLOCK_ID = "69047";
 
     // Updated SHARE_LINK and FINAL_DESTINATION_URL
     const SHARE_LINK = "https://t.me/share/url?url=%20JOIN%20THIS%20AMAZING%20GROUP%20%F0%9F%A5%B5%20-%20https%3A%2F%2Ft.me%2F%2B8ciXndietLxhYTAx";
@@ -261,33 +261,4 @@
       
       document.getElementById('percent-text').innerText = `${percent}% Completed`;
       document.getElementById('tasks-text').innerText = `${completedTasks} / ${totalTasks} Tasks`;
-      document.getElementById('progress-fill').style.width = `${percent}%`;
-
-      const unlockBtn = document.getElementById('unlock-btn');
-
-      if (completedTasks >= totalTasks) {
-        unlockBtn.disabled = false;
-        unlockBtn.classList.add('completed');
-        unlockBtn.innerText = "▶ WATCH FULL VIDEO NOW";
-      }
-    }
-
-    function handleShare() {
-      if (tg && tg.openTelegramLink) {
-        tg.openTelegramLink(SHARE_LINK);
-      } else {
-        window.open(SHARE_LINK, '_blank');
-      }
-    }
-
-    function openFinalLink() {
-      if (tg && tg.openTelegramLink && FINAL_DESTINATION_URL.includes("t.me")) {
-        tg.openTelegramLink(FINAL_DESTINATION_URL);
-      } else {
-        window.location.href = FINAL_DESTINATION_URL;
-      }
-    }
-  </script>
-
-</body>
-</html>
+      document.get
